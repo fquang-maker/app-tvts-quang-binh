@@ -1,5 +1,5 @@
 /* TVTS Quảng Bình — service worker: cache app shell để dùng offline */
-const CACHE = "tvts-qb-v3";
+const CACHE = "tvts-qb-v4";
 const ASSETS = [
   "./",
   "./index.html",
